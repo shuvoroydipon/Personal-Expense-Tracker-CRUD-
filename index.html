@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Personal Expense Tracker</h1>
+
+    <form id="expenseForm">
+
+        <input type="hidden" id="editIndex">
+
+        <div class="form-group">
+            <label>Expense Title</label>
+            <input type="text" id="title" required>
+        </div>
+
+        <div class="form-group">
+            <label>Amount (BDT)</label>
+            <input type="number" id="amount" required>
+        </div>
+
+        <div class="form-group">
+            <label>Category</label>
+
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Shopping</option>
+                <option>Bills</option>
+                <option>Entertainment</option>
+                <option>Others</option>
+            </select>
+
+        </div>
+
+        <div class="form-group">
+            <label>Date</label>
+            <input type="date" id="date" required>
+        </div>
+
+        <div class="form-group">
+            <label>Payment Method</label>
+
+            <select id="payment" required>
+
+                <option value="">Select Payment</option>
+                <option>Cash</option>
+                <option>bKash</option>
+                <option>Nagad</option>
+                <option>Card</option>
+
+            </select>
+
+        </div>
+
+        <div class="buttons">
+
+            <button type="submit">Add Expense</button>
+
+            <button type="button" id="resetBtn">Reset</button>
+
+            <button type="button" id="clearBtn">
+                Clear All
+            </button>
+
+        </div>
+
+    </form>
+
+    <hr>
+
+    <h2>Expense List</h2>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>Title</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th>Payment</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="expenseTable">
+
+        </tbody>
+
+    </table>
+
+    <hr>
+
+    <h2>Summary</h2>
+
+    <div class="summary">
+
+        <p>Total Expense :
+            <span id="totalExpense">0</span>
+        </p>
+
+        <p>Total Transactions :
+            <span id="totalTransaction">0</span>
+        </p>
+
+        <p>Highest Expense :
+            <span id="highestExpense">0</span>
+        </p>
+
+        <p>Lowest Expense :
+            <span id="lowestExpense">0</span>
+        </p>
+
+        <p>Average Expense :
+            <span id="averageExpense">0</span>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
